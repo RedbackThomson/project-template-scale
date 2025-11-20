@@ -14,5 +14,5 @@ spec:
   readme: |
     This template creates a series of S3 Buckets to test the scale of a
     control plane.
-  repository: xpkg.upbound.io/RedbackThomson/project-template-scale
-  source: github.com/RedbackThomson/project-template-scale
+  repository: xpkg.upbound.io/redbackthomson/project-template-scale
+  source: github.com/redbackthomson/project-template-scale
