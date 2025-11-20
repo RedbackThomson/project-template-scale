@@ -1,0 +1,16 @@
+apiVersion: apiextensions.crossplane.io/v1
+kind: Composition
+metadata:
+  name: xscalingresources.scale.upbound.io
+spec:
+  compositeTypeRef:
+    apiVersion: scale.upbound.io/v1alpha1
+    kind: XScalingResource
+  mode: Pipeline
+  pipeline:
+  - functionRef:
+      name: redbackthomson-project-template-scalexscalingresource
+    step: xscalingresource
+  - functionRef:
+      name: crossplane-contrib-function-auto-ready
+    step: crossplane-contrib-function-auto-ready
