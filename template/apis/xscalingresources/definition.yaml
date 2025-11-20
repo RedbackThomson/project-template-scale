@@ -1,0 +1,31 @@
+apiVersion: apiextensions.crossplane.io/v1
+kind: CompositeResourceDefinition
+metadata:
+  name: xscalingresources.scale.upbound.io
+spec:
+  group: scale.upbound.io
+  names:
+    categories:
+    - crossplane
+    kind: XScalingResource
+    plural: xscalingresources
+  versions:
+  - name: v1alpha1
+    referenceable: true
+    schema:
+      openAPIV3Schema:
+        description: XScalingResource is the Schema for the XScalingResource API.
+        properties:
+          spec:
+            description: XScalingResourceSpec defines the desired state of XScalingResource.
+            properties:
+              count:
+                type: number
+            type: object
+          status:
+            description: XScalingResourceStatus defines the observed state of XScalingResource.
+            type: object
+        required:
+        - spec
+        type: object
+    served: true

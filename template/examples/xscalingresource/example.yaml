@@ -1,0 +1,6 @@
+apiVersion: scale.upbound.io/v1alpha1
+kind: XScalingResource
+metadata:
+  name: example
+spec:
+  count: 100

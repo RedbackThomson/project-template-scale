@@ -1,12 +1,18 @@
 apiVersion: meta.dev.upbound.io/v1alpha1
 kind: Project
 metadata:
-  name: project-template-starter
+  name: project-template-scale
 spec:
-  description: This is where you can describe your project.
+  dependsOn:
+  - apiVersion: pkg.crossplane.io/v1
+    kind: Provider
+    package: xpkg.upbound.io/upbound/provider-aws-s3
+    version: v2.2.0
+  description: A template for scale testing a control plane.
   license: Apache-2.0
   maintainer: Upbound User <user@example.com>
   readme: |
-    This is where you can add a readme for your project.
-  repository: xpkg.upbound.io/upbound/project-template-starter
-  source: github.com/upbound/project-template-starter
+    This template creates a series of S3 Buckets to test the scale of a
+    control plane.
+  repository: xpkg.upbound.io/RedbackThomson/project-template-scale
+  source: github.com/RedbackThomson/project-template-scale

@@ -1,12 +1,9 @@
-name: project-template-starter
-description: "A template for creating a new project"
+name: project-template-scale
+description: "A template for scale testing a control plane"
 version: 0.1.0
 
 languages:
 - go
-- go-templating
-- kcl
-- python
 
 # Directory and file renaming patterns
 rename:
@@ -15,15 +12,6 @@ rename:
     - pattern: "*-go"
       replacement: "*"
       languages: ["go"]
-    - pattern: "*-go-templating"
-      replacement: "*"
-      languages: ["go-templating"]
-    - pattern: "*-python"
-      replacement: "*"
-      languages: ["python"]
-    - pattern: "*-kcl"
-      replacement: "*"
-      languages: ["kcl"]
 
 files:
   # Template files that need variable substitution
